@@ -1,0 +1,6 @@
+{
+  "name": "Malanca Motos",
+  "description": "Catálogo e-commerce de motos de alta cilindrada, repuestos y equipamiento premium con estética industrial de competición.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
